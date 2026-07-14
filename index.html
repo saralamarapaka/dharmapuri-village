@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JAGITIAL DISTRICT - DHARMAPURI MANDAL</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#eef3f8;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b5394;
+padding:15px 25px;
+color:#fff;
+box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+
+.title{
+text-align:center;
+flex:1;
+}
+
+.title h1{
+font-size:30px;
+margin-bottom:5px;
+}
+
+.title h2{
+font-size:18px;
+font-weight:normal;
+}
+
+.search-box{
+width:95%;
+max-width:800px;
+margin:20px auto;
+}
+
+.search-box input{
+width:100%;
+padding:14px;
+font-size:17px;
+border:1px solid #ccc;
+border-radius:10px;
+outline:none;
+}
+
+.search-box input:focus{
+border-color:#0b5394;
+}
+
+.container{
+width:95%;
+max-width:1100px;
+margin:auto;
+padding-bottom:40px;
+}
+
+.place{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.place:hover{
+transform:translateY(-3px);
+}
+
+.left{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.icon{
+width:55px;
+height:55px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+background:#dbeeff;
+font-size:28px;
+}
+
+.info h3{
+color:#0b5394;
+margin-bottom:5px;
+}
+
+.info p{
+color:#666;
+}
+
+.open-btn{
+background:#0b5394;
+color:#fff;
+padding:10px 18px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.open-btn:hover{
+background:#1565c0;
+}
+
+footer{
+background:#0b5394;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:12px;
+}
+
+.logo{
+width:60px;
+height:60px;
+}
+
+.place{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.open-btn{
+width:100%;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="ou-logo.png" alt="OU Logo" class="logo">
+
+<div class="title">
+<h1>JAGITIAL DISTRICT</h1>
+<h2>DHARMAPURI MANDAL</h2>
+</div>
+
+<img src="otbi-logo.png" alt="OTBI Logo" class="logo">
+
+</header>
+
+<div class="search-box">
+<input
+type="text"
+id="search"
+placeholder="Search Place..."
+onkeyup="searchPlaces()">
+</div>
+
+<div class="container" id="places">
+  <!-- 1 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🌊</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Dharmapur Pond</h3>
+            <p>Pond</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.76203,78.90891" target="_blank">Open Map</a>
+</div>
+
+<!-- 2 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🌳</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Municipal Park</h3>
+            <p>Park</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.79174,78.91367" target="_blank">Open Map</a>
+</div>
+
+<!-- 3 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛍️</div>
+        <div class="info">
+            <h3>JGL-DHMPR-LVR Shopping Mall</h3>
+            <p>Shopping Mall</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.79068,78.91381" target="_blank">Open Map</a>
+</div>
+
+<!-- 4 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏛️</div>
+        <div class="info">
+            <h3>JGL-DHMPR-District Collector Complex</h3>
+            <p>Government Office</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.77865,78.91096" target="_blank">Open Map</a>
+</div>
+
+<!-- 5 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛕</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Pochamma Temple</h3>
+            <p>Temple</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.77820,78.90558" target="_blank">Open Map</a>
+</div>
+
+<!-- 6 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🌾</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Mango Market/Agriculture</h3>
+            <p>Market</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.80098,78.87952" target="_blank">Open Map</a>
+</div>
+
+<!-- 7 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🎓</div>
+        <div class="info">
+            <h3>JGL-DHMPR-NVS Junior College</h3>
+            <p>College</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78888,78.91174" target="_blank">Open Map</a>
+</div>
+
+<!-- 8 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛣️</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Islampura Street</h3>
+            <p>Street</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78885,78.91185" target="_blank">Open Map</a>
+</div>
+
+<!-- 9 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏦</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Axis Bank Branch</h3>
+            <p>Bank</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78940,78.91355" target="_blank">Open Map</a>
+</div>
+
+<!-- 10 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏘️</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Arvind Nagar</h3>
+            <p>Residential Area</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78887,78.91349" target="_blank">Open Map</a>
+</div>
+<!-- 11 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏘️</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Sri Valmiki Aavasam</h3>
+            <p>Residential Area</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.77930,78.90719" target="_blank">Open Map</a>
+</div>
+
+<!-- 12 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">⛽</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Indian Oil</h3>
+            <p>Petrol Pump</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78800,78.91408" target="_blank">Open Map</a>
+</div>
+
+<!-- 13 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏧</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Central Bank of India ATM</h3>
+            <p>ATM</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78705,78.91324" target="_blank">Open Map</a>
+</div>
+
+<!-- 14 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🚌</div>
+        <div class="info">
+            <h3>JGL-DHMPR-TSRTC Logistic</h3>
+            <p>TSRTC Office</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78977,78.91351" target="_blank">Open Map</a>
+</div>
+
+<!-- 15 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏛️</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Dharur Gram Panchayat</h3>
+            <p>Gram Panchayat</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.76164,78.91308" target="_blank">Open Map</a>
+</div>
+
+<!-- 16 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏠</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Konda Ramcharan</h3>
+            <p>Residence</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78956,78.91399" target="_blank">Open Map</a>
+</div>
+
+<!-- 17 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛕</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Sri Hanuman Temple</h3>
+            <p>Temple</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.79013,78.91425" target="_blank">Open Map</a>
+</div>
+
+<!-- 18 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🚌</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Jagtial New Bus Station</h3>
+            <p>Bus Station</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78930,78.91350" target="_blank">Open Map</a>
+</div>
+
+<!-- 19 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏠</div>
+        <div class="info">
+            <h3>JGL-DHMPR-Amma Hostel</h3>
+            <p>Hostel</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.78555,78.91484" target="_blank">Open Map</a>
+</div>
+</div>
+
+<footer>
+© 2026 JAGITIAL DISTRICT - DHARMAPURI MANDAL
+</footer>
+
+<script>
+
+function searchPlaces(){
+
+let input=document.getElementById("search").value.toLowerCase();
+
+let places=document.getElementsByClassName("place");
+
+for(let i=0;i<places.length;i++){
+
+let text=places[i].innerText.toLowerCase();
+
+places[i].style.display=text.includes(input)?"flex":"none";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
